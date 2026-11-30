@@ -1,4 +1,4 @@
-# SkyRoute — Vercel-ready full-stack project (Group 39)
+# SkyRoute
 
 This version is adapted for Vercel serverless deployment. It uses:
 - Frontend: HTML, CSS and JavaScript in `public/`
