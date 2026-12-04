@@ -1,0 +1,1 @@
+SkyRoute media folder. The homepage video element looks for hero-video.mp4 in this folder and automatically uses hero-image.png as its poster/fallback. Add your licensed MP4 as public/media/hero-video.mp4. Keep the filename exactly the same to update the background video later. Other site imagery can be organised in subfolders here.
